@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'gilroy';
+    src: url(/Gilroy-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'gilroy';
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 10px;
+
+            section{
+                height: 100%;
+                border: none;
+                flex-grow: 1;
+                background-position: center;
+                background-size: cover;
+                transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+                cursor: pointer;
+            }
+
+            section:nth-child(1){
+                background-image: url(https://i.pinimg.com/1200x/11/64/cf/1164cfcab0c2ebb658e15081214b1dfc.jpg);
+        
+            }
+            
+            section:nth-child(2){
+                background-image: url(https://i.pinimg.com/1200x/bd/78/e7/bd78e7cc0e77ead653fb4ba6262ab30a.jpg);
+
+            }
+
+            section:nth-child(3){
+                background-image: url(https://i.pinimg.com/1200x/61/c6/86/61c68613b64d5a2b76341a64c9325330.jpg);
+            }
+
+            section:nth-child(4){
+                background-image: url(https://i.pinimg.com/1200x/39/c6/c2/39c6c2b450d9e0797af099da56a07b66.jpg);
+            }
+
+            section:nth-child(5){
+                background-image: url(https://i.pinimg.com/1200x/b8/e1/dc/b8e1dc14c0d1ea31cd3bc81d8223551c.jpg);
+            }
+
+            section:hover{
+                flex-grow: 2;
+            }
+
+
+
+
+
+}
